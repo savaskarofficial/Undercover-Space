@@ -1,0 +1,13 @@
+# This repository accepts project documents and release assets only.
+# Files are ignored unless explicitly allowed below.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/THIRD_PARTY_NOTICES.txt
+!/docs/
+!/docs/*.md
+!/downloads/
+!/downloads/Undercover-Space.apk
+!/downloads/Undercover-Space-Download.zip
+!/downloads/SHA256SUMS
