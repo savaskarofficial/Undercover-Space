@@ -33,14 +33,10 @@ The virtualization distribution used by the project is **UndercoverEngine**. Gue
 
 ## Documentation
 
-- [Project details](docs/PROJECT_DETAILS.md) — Spaces, app copies, profiles and the role of UndercoverEngine.
-- [Installation and updates](docs/INSTALLATION.md) — Install an APK, check its checksum and update carefully.
-- [Support and issue reporting](docs/SUPPORT.md) — Provide the information needed to investigate a problem.
-- [Repository maintenance](docs/REPOSITORY_GUIDE.md) — Keep this information current while publishing individual APK releases.
-- [Publishing commands](docs/PUBLISHING.md) — Create your own commit, push the public repository and publish APK releases.
-- [Licensing and attribution](docs/LICENSING.md) — Understand the scope of component licenses and accompanying notices.
-
-The project documentation is intentionally independent of any particular app release. Consult the selected release's notes for build-specific information.
+- [Project details](docs/PROJECT_DETAILS.md): Spaces, app copies, profiles and the role of UndercoverEngine.
+- [Installation and updates](docs/INSTALLATION.md): Install an APK, check its checksum and update carefully.
+- [Support and issue reporting](docs/SUPPORT.md): Provide the information needed to investigate a problem.
+- [Licensing and attribution](docs/LICENSING.md): Understand the scope of component licenses and accompanying notices.
 
 ## Project identity
 
