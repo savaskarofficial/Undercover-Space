@@ -1,42 +1,36 @@
 # Undercover Space
 
-**Android virtual app spaces by Undercover IT Firm.**
+Undercover Space is an Android app from Undercover IT Firm. Use it to keep copies of supported apps in separate Spaces and manage their device profiles in one place.
 
-Undercover Space brings app copies, virtual spaces and device-profile controls together in one Android application. It is designed to help users organize separate app environments and manage them from a central host interface.
-
-This repository provides project information, user guidance and APK downloads. Application source code is maintained separately.
+This repository contains the user guides and APK downloads. We maintain the app source separately.
 
 ## Download
 
-### [Download Undercover Space](downloads/Undercover-Space-Download.zip)
+Get the current APK from [GitHub Releases](https://github.com/savaskarofficial/Undercover-Space/releases). Check the release notes for changes, test results and known issues. See the [installation guide](docs/INSTALLATION.md) for Android requirements, checksum verification and updates.
 
-The download bundle contains the APK, its accompanying third-party notices and checksums. Extract the bundle before installing the APK.
+The archived 0.4.68 download is also available as a [ZIP bundle](downloads/Undercover-Space-Download.zip) or [standalone APK](downloads/Undercover-Space.apk). Use GitHub's Download button to save a file from its repository page. Extract the ZIP before opening its APK.
 
-[APK file](downloads/Undercover-Space.apk) · [Download checksums](downloads/SHA256SUMS) · [Third-party notices](THIRD_PARTY_NOTICES.txt) · [Installation guide](docs/INSTALLATION.md)
+Keep the notices with any APK you share. [Archive checksums](downloads/SHA256SUMS) · [Third-party notices](THIRD_PARTY_NOTICES.txt)
 
-Keep the notices with the APK when sharing a download. Published builds, when available, are listed in [GitHub Releases](https://github.com/savaskarofficial/Undercover-Space/releases).
-
-On a Git hosting file page, use its download control to save the APK. Release-specific changes, requirements, test status and compatibility notes belong to the selected release's notes. Choose a build appropriate for your device and intended use.
-
-## What Undercover Space provides
+## What you can do
 
 | Area | Purpose |
 | --- | --- |
-| Virtual spaces | Organize apps into separate virtual environments |
-| App copies | Manage multiple instances of supported applications |
-| Device profiles | Configure the device-profile options exposed by the app |
-| App management | Access the available launch, stop, import and copy-management controls |
-| File tools | Inspect and manage supported files through the app's available tools |
-| Diagnostics | Gather information to help investigate compatibility and runtime issues |
+| Virtual spaces | Organize apps into separate environments |
+| App copies | Run multiple copies of a supported app |
+| Device profiles | Set the device information that supported apps see |
+| App management | Import apps, launch or stop them, and manage their copies |
+| File tools | Browse and manage supported files |
+| Diagnostics | Collect details for troubleshooting |
 
-The virtualization distribution used by the project is **UndercoverEngine**. Guest-app behavior depends on the application, Android environment and device manufacturer. A successful app launch alone does not confirm that every sign-in, background-service or native-code feature works.
+UndercoverEngine runs the app copies. Compatibility depends on the app, Android version and phone. Check the release notes for the features you need, such as sign-in or background services.
 
 ## Documentation
 
-- [Project details](docs/PROJECT_DETAILS.md): Spaces, app copies, profiles and the role of UndercoverEngine.
-- [Installation and updates](docs/INSTALLATION.md): Install an APK, check its checksum and update carefully.
-- [Support and issue reporting](docs/SUPPORT.md): Provide the information needed to investigate a problem.
-- [Licensing and attribution](docs/LICENSING.md): Understand the scope of component licenses and accompanying notices.
+- How Spaces, app copies and device profiles work. [Project details](docs/PROJECT_DETAILS.md)
+- How to install, verify or update an APK. [Installation and updates](docs/INSTALLATION.md)
+- What to include in a bug report. [Support and issue reporting](docs/SUPPORT.md)
+- Component licenses and accompanying notices. [Licensing and attribution](docs/LICENSING.md)
 
 ## Project identity
 
@@ -49,4 +43,4 @@ The virtualization distribution used by the project is **UndercoverEngine**. Gue
 
 ## Notices
 
-Undercover Space incorporates third-party components with their own authorship and licensing. The [third-party notices accompanying this distribution](THIRD_PARTY_NOTICES.txt) retain those credits and license texts, including supplemental notices. The project's branding does not replace the licenses of incorporated components. See [licensing and attribution](docs/LICENSING.md) for their scope.
+Each third-party component retains its own license and credits. The accompanying notices include those credits, license texts and supplemental notices. [Third-party notices](THIRD_PARTY_NOTICES.txt) · [Licensing and attribution](docs/LICENSING.md)

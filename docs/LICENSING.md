@@ -1,12 +1,12 @@
 # Licensing and third-party notices
 
-Undercover Space incorporates components that retain their own authorship, licenses and applicable notices. Project branding and maintainer attribution do not replace those component terms.
+The license terms and credits for third-party components apply under the Undercover Space branding.
 
 ## Accompanying notices
 
-The [third-party notices](../THIRD_PARTY_NOTICES.txt) accompany the distributed APK and contain retained license texts, component acknowledgements and supplemental notices. The [download bundle](../downloads/Undercover-Space-Download.zip) keeps the APK and those notices together.
+The [third-party notices](../THIRD_PARTY_NOTICES.txt) contain the license texts, component credits and supplemental notices that accompany the APK. The [archived 0.4.68 bundle](../downloads/Undercover-Space-Download.zip) includes the APK and its notices.
 
-Companion notices can include corrections made after an APK was built. Updating these documents does not change the license page displayed inside an existing signed APK. Distribute the accompanying notices with the APK, and keep the embedded notices aligned when preparing a new build.
+Notices distributed alongside an APK can include corrections made after that APK was signed. The in-app license page comes from the signed package. Share the accompanying notices with the APK, and update the in-app notices when preparing a new build.
 
 ## Component scope
 
@@ -16,7 +16,7 @@ Companion notices can include corrections made after an APK was built. Updating 
 | FreeReflection, toml4j and xDL | Their respective MIT copyright and permission notices |
 | Adapted LineageOS device-catalogue material | Creative Commons Attribution-ShareAlike 3.0 Unported, with attribution and a description of changes |
 
-The notice file preserves upstream identities and separately attributes project-specific modifications. The designation of a privately maintained engine does not change the licenses of incorporated material.
+The notices credit the upstream authors and identify changes made for this project. The licenses of included components apply to the privately maintained engine where it uses those components.
 
 ## Original project material
 
@@ -26,11 +26,11 @@ Application source is maintained in a separate development environment. The iden
 
 ## References and maintenance
 
-- [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), including its redistribution and NOTICE conditions.
-- [MIT license](https://opensource.org/license/mit), including its copyright and permission-notice condition.
-- [Creative Commons Attribution-ShareAlike 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/legalcode), for the adapted catalogue material.
+- Redistribution and NOTICE conditions. [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- Copyright and permission-notice condition. [MIT license](https://opensource.org/license/mit)
+- License for the adapted catalogue material. [Creative Commons Attribution-ShareAlike 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/legalcode)
 - [GitHub guidance on repository licensing](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
-Keep legal license identifiers and original copyright notices intact. These are distinct from application-version identifiers, which belong in release metadata. Updating identified notices does not constitute a complete provenance review of every bundled component or every distribution obligation.
+Keep license identifiers and original copyright notices intact. Use release metadata for app version numbers. The review covered the listed notice corrections. A full provenance and distribution review has a wider scope.
 
 [Back to the project overview](../README.md)

@@ -2,42 +2,38 @@
 
 ## Download and install
 
-1. Download and extract the [Undercover Space download bundle](../downloads/Undercover-Space-Download.zip), or choose a build from the project's published releases.
-2. Keep its accompanying notices and checksum, and read the selected release's requirements and compatibility notes.
-3. Open the downloaded APK on the Android device where you intend to install it.
-4. If Android requests permission to install from the downloading app, review and approve that request for the installation you initiated.
-5. Complete installation, open Undercover Space and follow the app's setup flow.
+1. Download an APK from [GitHub Releases](https://github.com/savaskarofficial/Undercover-Space/releases). If you need version 0.4.68, download and extract the [archived ZIP bundle](../downloads/Undercover-Space-Download.zip).
+2. Keep the APK's notices and checksum. Check the release notes for known issues.
+3. Open the APK on your Android device.
+4. If Android asks whether to allow installs from the app you used to open the APK, review the prompt before approving it.
+5. Finish the installation, then open Undercover Space and follow the setup prompts.
 
-Android requirements and supported device architectures are recorded for each release. The project overview does not promise compatibility with every device or guest application.
+The 0.4.94 sideload APK requires Android 8.0 (API 26) or newer and supports ARM64 and ARMv7 devices. Guest app compatibility varies by release and device.
 
 ## Check the download
 
-The repository's [checksum file](../downloads/SHA256SUMS) checks the standalone APK and the download bundle. The checksum file inside the extracted bundle checks its APK and accompanying notices. Keep each checksum with the files from the same download or release.
+To verify an APK from GitHub Releases, compare its SHA-256 hash with the published checksum for that asset. The [0.4.68 checksum file](../downloads/SHA256SUMS) covers the archived standalone APK and ZIP. The checksum file inside that ZIP covers its APK and notices.
 
-On Windows PowerShell:
+In Windows PowerShell, replace the example filename with the name of your APK if needed.
 
 ```powershell
 Get-FileHash .\Undercover-Space.apk -Algorithm SHA256
 ```
 
-On a system with `sha256sum`, place both files in the same directory and run:
+For the archived download, put the standalone APK, ZIP and checksum file in the same directory. If you extracted the ZIP, switch to its extracted directory instead. Run this command from the directory that contains `SHA256SUMS`.
 
 ```bash
 sha256sum -c SHA256SUMS
 ```
 
-A matching checksum confirms that the files match. Application behavior and device compatibility still require testing on the intended device.
-
-When verifying the repository download directory with `sha256sum -c SHA256SUMS`, keep both the standalone APK and the download ZIP in that directory. When verifying an extracted download bundle, run the same command inside the extracted bundle.
+A matching checksum confirms that the download matches the published file. Check app behavior on the Android device you plan to use.
 
 ## Update an existing installation
 
-Use an APK intended to update the installed application. Android checks the package identity and signing compatibility during an update. Read the release notes before replacing an evaluation build or moving between release channels.
+Android checks the APK's package ID and signing certificate during an update. Use a build from your installed release channel, and read the release notes before moving between evaluation and regular releases. A change of signing certificate requires a supported signing-certificate rotation.
 
-An APK signed with a different certificate normally cannot update an existing installation unless a supported signing-certificate rotation connects them. A matching application name or package name does not establish signing compatibility. Record the exact installation error before attempting to resolve an update failure.
+Back up any data you need to keep before changing builds. Uninstalling Undercover Space can remove its local Spaces and data.
 
-Keep a backup of data that matters to you. Avoid uninstalling the application solely to force an update, because removing the host application can remove its local spaces and data.
-
-If installation or updating fails, record Android's exact message and follow the [support guide](SUPPORT.md). Include the installed and attempted build information in the report.
+If the install fails, report Android's exact message and both app versions. [Support guide](SUPPORT.md)
 
 [Back to the project overview](../README.md)
